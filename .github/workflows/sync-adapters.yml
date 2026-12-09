@@ -67,7 +67,7 @@ jobs:
         run: echo "subject=$(cat .syncAdapters_subject.txt)" >> $GITHUB_OUTPUT
 
       - name: Send mail
-        uses: dawidd6/action-send-mail@v18
+        uses: dawidd6/action-send-mail@v24
         if: always()
         with:
           # for documentation see https://github.com/marketplace/actions/send-email
